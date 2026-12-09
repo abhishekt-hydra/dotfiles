@@ -1,0 +1,4 @@
+interface:
+  display_name: "OptMemPro"
+  short_description: "Search OptMem history and nap summaries with Rust Turso"
+  default_prompt: "Use $optmempro to record and recall this workspace's memories."
