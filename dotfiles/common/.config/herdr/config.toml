@@ -13,7 +13,9 @@ delivery = "system"
 
 [theme]
 name = "one-dark"
-auto_switch = false
+auto_switch = true
+dark_name = "one-dark"
+light_name = "one-light"
 
 [ui.sound]
 enabled = true

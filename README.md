@@ -169,6 +169,19 @@ the tool entries and install tasks from the template into `~/.config/mise/config
 
 To enroll another existing configuration file, run `mise bootstrap dotfiles track <path>`.
 
+## Light and dark theme
+
+`bin/theme` switches Ghostty and the herdr sessions inside it, live:
+
+```sh
+theme          # toggle
+theme light    # or: dark, system (follow macOS), status
+```
+
+It rewrites `window-theme` in `~/.config/ghostty/config` and signals Ghostty to
+reload. Ghostty picks the matching half of `theme = dark:...,light:...`; herdr
+follows through `auto_switch`, `dark_name` and `light_name` in its `[theme]` table.
+
 ## macOS lid-closed caffeinate
 
 `topics/macos/system/caffeinate-lid.zsh`, loaded by `.zshrc`, extends `caffeinate -d`: it prevents
